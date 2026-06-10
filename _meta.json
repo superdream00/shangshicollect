@@ -1,0 +1,10 @@
+{
+  "slug": "shangshicollect",
+  "name": "上市公司财报数据采集",
+  "version": "1.0.0",
+  "description": "从上市公司年度报告PDF中批量提取财务数据（净利润、研发投入、研发人员等），写入Excel并美化",
+  "author": "local",
+  "tags": ["finance", "pdf", "excel", "年报", "财报"],
+  "dependencies": ["pandas", "openpyxl", "PyPDF2"],
+  "publishedAt": null
+}
